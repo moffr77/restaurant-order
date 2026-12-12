@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#173f38">
+<link rel="icon" href="data:,">
+<title>منيو على الماشي | طلب بالصوت</title>
+<style>
+:root{color-scheme:light;--bg:#f8f5eb;--ink:#172c27;--sub:#4d5c55;--green:#173f38;--lite:#e3f1e2;--paper:#fffefa;--line:#deded2;--warn:#733709;--warn-bg:#fff2d9;--gold:#f7d57f}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,'Noto Sans Arabic UI','Segoe UI',Tahoma,sans-serif;line-height:1.55}main{width:min(100% - 28px,920px);margin:14px auto 28px}.mast{padding:20px 18px;background:var(--green);color:#fff;border-radius:21px;position:relative;overflow:hidden}.mast::before,.mast::after{content:'';position:absolute;pointer-events:none;border:1px solid #99c6b64a;width:132px;height:132px;border-radius:50%;inset-inline-end:-37px;inset-block-start:-52px}.mast::after{width:106px;height:106px;inset-inline-end:-24px;inset-block-start:-39px}.badge{display:inline-flex;gap:6px;align-items:center;font-size:.78rem;font-weight:750;color:var(--gold)}.badge::before{content:'';width:7px;height:7px;background:var(--gold);border-radius:100%}h1,h2,p{margin:0}h1{font-size:clamp(1.68rem,7.3vw,2.5rem);line-height:1.3;margin:6px 0 4px;letter-spacing:0}.mast p{color:#e4eee8;font-size:.88rem}.flow{display:grid;gap:12px;margin-block-start:12px;align-items:start}.col{display:grid;gap:12px;min-width:0}.card{padding:15px;background:var(--paper);border:1px solid var(--line);border-radius:16px}.headline{display:flex;align-items:center;gap:8px;margin-block-end:9px}.num{height:26px;min-width:26px;display:inline-grid;place-items:center;background:var(--lite);color:var(--green);border-radius:8px;font-weight:850;font-size:.86rem}h2{font-size:1.12rem;font-weight:850}.hint,.small{color:var(--sub);font-size:.79rem}button,a.action{font:inherit;font-weight:750;min-height:44px;border-radius:10px;border:1px solid transparent;padding:6px 10px;cursor:pointer;color:var(--green);text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;background:#f0f3eb}button:disabled{cursor:not-allowed;color:#4d5c55;background:#eceee8}button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #a96511;outline-offset:2px}.mic{width:100%;background:var(--green);color:#fff;margin-block-end:4px}.mic.rec{background:#833c28}.mic svg{inline-size:20px;block-size:20px;flex:none}#mic-state{margin-block-end:10px;min-height:1.25em}.input-label{display:block;font-size:.83rem;font-weight:750;margin-block-end:3px}textarea{display:block;resize:vertical;width:100%;min-height:69px;background:#fafbf7;border:1px solid #becac0;border-radius:10px;color:var(--ink);font:inherit;font-size:1rem;line-height:1.45;padding:9px 11px}textarea::placeholder{color:#5e6b64}.controls,.share-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-block-start:8px}.controls .primary,.share-actions .primary{color:#fff;background:var(--green)}.notice{margin-block-start:9px;padding:7px 10px;background:var(--warn-bg);color:var(--warn);border-radius:8px;font-size:.81rem;overflow-wrap:anywhere}.notice.ok{background:var(--lite);color:var(--green)}[hidden]{display:none!important}ul{list-style:none;padding:0;margin:0}.empty{font-size:.85rem;color:var(--sub);padding-block:6px 10px}.clear{background:none;color:var(--sub);margin-inline-start:auto;font-size:.78rem;padding:4px 7px}.cartrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 8px;align-items:center;border-block-start:1px solid var(--line);padding-block:8px}.itemname{display:block;font-size:.91rem;font-weight:850;overflow-wrap:anywhere}.price{display:block;font-size:.75rem;color:var(--sub)}.stepper{direction:ltr;display:grid;grid-template-columns:44px 25px 44px;align-items:center;text-align:center}.stepper button{padding:0;min-height:44px;border-radius:11px;font-size:1.22rem;background:#ebf1e9}.lineprice{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font-size:.85rem;gap:5px;color:var(--sub);padding:2px 0}.lineprice bdi{font-size:1rem;color:var(--ink);font-weight:800}.amount{font-family:'Noto Sans Arabic','Segoe UI',Tahoma,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}.stepper bdi{font-size:1.1rem;font-weight:800}.total{display:flex;align-items:center;justify-content:space-between;gap:6px;border-block-start:1px solid var(--line);padding-block-start:8px;font-weight:800}.total b{font-size:1.42rem;color:var(--green);white-space:nowrap}.menu-list{display:grid;gap:5px;grid-template-columns:1fr 1fr;margin-block-start:9px}.menu-list button{min-width:0;justify-content:space-between;text-align:start;width:100%;padding:5px 8px;line-height:1.35;gap:4px;background:#f3f4eb;font-size:.83rem}.menu-list .price{margin-block-start:2px}.addmark{font-size:1.1rem}.bottom{font-size:.75rem;color:var(--sub);padding:2px 3px}summary{font-weight:750;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:7px}summary::before{content:'＋'}details[open]>summary::before{content:'−'}.about p+p{margin-top:5px}.preview{margin-block-start:10px;padding:11px;background:#f3f4eb;border-radius:10px}.preview h3{margin:0;font-size:.94rem}.preview textarea{margin-block-start:7px;height:135px;font-size:.88rem}.preview .small{margin-block-start:4px}.share-actions .primary{grid-column:1/-1}@media(min-width:720px){main{margin-top:28px}.mast{padding:24px}.flow{grid-template-columns:1.1fr 1fr}.card{padding:18px}}@media(max-width:340px){main{width:calc(100% - 20px)}.card{padding:12px}.stepper{grid-template-columns:44px 22px 44px}}
+</style>
+</head>
+<body>
+<main>
+<header class="mast">
+<span class="badge">نموذج تجريبي للمطاعم</span>
+<h1>منيو على الماشي</h1>
+<p>قول طلبك أو اكتبه. راجع الحساب وافتحه في واتساب.</p>
+</header>
+<div class="flow">
+<div class="col">
+<section class="card" aria-labelledby="order-heading">
+<div class="headline"><span class="num" aria-hidden="true">١</span><h2 id="order-heading">قول أو اكتب طلبك</h2></div>
+<button class="mic" id="mic" type="button" aria-describedby="mic-state"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v3m-4 0h8"/></svg><span id="mic-label">ابدأ الكلام</span></button>
+<p id="mic-state" class="hint" role="status">الصوت تجريبي. المتصفح ممكن يبعت الصوت لخدمة تحويل الكلام.</p>
+<label class="input-label" for="order">نص الطلب</label>
+<textarea id="order" maxlength="400" spellcheck="false" placeholder="عايز اتنين شاورما وواحد كولا"></textarea>
+<div class="controls"><button type="button" class="primary" id="parse">حلّل الطلب</button><button type="button" id="sample">جرّب مثال</button></div>
+<p class="notice" id="parse-state" role="status" hidden></p>
+</section>
+</div>
+<div class="col">
+<section class="card" id="basket" aria-labelledby="cart-heading">
+<div class="headline"><span class="num" aria-hidden="true">٢</span><h2 id="cart-heading">سلّتك</h2><button type="button" class="clear" id="clear" hidden>فضّي السلة</button></div>
+<p class="empty" id="empty">السلة فاضية. حلّل الطلب أو اختار من المنيو.</p>
+<ul id="rows"></ul>
+<div class="total"><span>الإجمالي</span><b id="total" class="amount" aria-live="polite">٠ جنيه</b></div>
+<div class="preview" id="preview" hidden>
+<h3>رسالة واتساب الجاهزة</h3>
+<label class="small" for="message">راجع الرسالة قبل ما تفتح واتساب.</label>
+<textarea id="message" readonly></textarea>
+<div class="share-actions"><a id="whatsapp" class="action primary" target="_blank" rel="noopener noreferrer">اختار محادثة في واتساب</a></div>
+<p class="small">اختار رقم المطعم بنفسك واضغط إرسال جوّه واتساب. الديمو ما بيبعتش حاجة لوحده.</p>
+</div>
+</section>
+<section class="card" aria-labelledby="menu-heading">
+<div class="headline"><span class="num" aria-hidden="true">٣</span><h2 id="menu-heading">المنيو التجريبي</h2></div>
+<p class="small">الأسعار أمثلة بالجنيه المصري. دوس على الصنف عشان تضيفه.</p>
+<ul class="menu-list" id="menu"></ul>
+</section>
+<details class="bottom about"><summary>إيه اللي محتاج نت؟</summary><p>تحميل اللينك لأول مرة محتاج نت. بعد التحميل، الكتابة وتحليل الطلب والحساب شغّالين على جهازك من غير نت. ولو فتحت ملف الديمو من جهازك، مش محتاج نت عشان يحمّل.</p><p>الميكروفون محتاج إذن. تحويل الكلام في المتصفح ممكن يحتاج نت ويبعث الصوت لخدمة المتصفح. فتح واتساب عشان تبعت الطلب محتاج نت. الصفحة نفسها ما بتبعتش الطلب أو تسجّل الصوت.</p><p>التحليل بيعرف أصناف المنيو والكميات البسيطة. لما تحلّل طلب جديد واتعرف على أصناف، بيستبدل محتوى السلة. راجع أي تفاصيل تانية بنفسك.</p></details>
+</div>
+</div>
+</main>
+<script>
+'use strict';
+const menu = [
+  { id:'shawarma', name:'شاورما', price:65, aka:['ساندوتش شاورما', 'ساندوتشات شاورما', 'سندوتش شاورما', 'سندوتشات شاورما', 'شاورما فراخ', 'شاورما دجاج', 'شاورما'] },
+  { id:'burger', name:'برجر', price:75, aka:['ساندوتش برجر', 'ساندوتشات برجر', 'برجر', 'برغر', 'برجرات'], dual:['برجرين','برغرين'] },
+  { id:'fries', name:'بطاطس', price:30, aka:['طبق بطاطس', 'اطباق بطاطس', 'بطاطس مقلية', 'بطاطس'] },
+  { id:'falafel', name:'طعمية', price:15, aka:['ساندوتشات طعمية', 'ساندوتش طعمية', 'سندوتش طعمية', 'طعمية', 'فلافل'] },
+  { id:'koshary', name:'كشري', price:50, aka:['علبة كشري', 'علب كشري', 'طبق كشري', 'كشري'] },
+  { id:'cola', name:'كولا', price:25, aka:['ازازة كولا','علبة كولا','كانز كولا','كوكا كولا','كوكاكولا','بيبسي','كولا'] },
+  { id:'water', name:'مياه', price:10, aka:['ازازة مية','ازازة مياه','زجاجة مياه','مياه','مية','ماء'] },
+];
+const arab = '٠١٢٣٤٥٦٧٨٩';
+const eg = new Intl.NumberFormat('ar-EG',{numberingSystem:'arab'});
+const fmt = n => eg.format(n);
+const price = n => `${fmt(n)} جنيه`;
+const lineTotal = (item,qty) => item.price*qty;
+const sample = 'عايز اتنين شاورما وواحد كولا';
+const maxQty = 99;
+const words = [[],['واحد','واحدة'],['اتنين','اثنين','تنين','اتنان','اثنان','اتنتين','اثنتين'],['تلاتة','تلات','ثلاثة','ثلاث'],['اربعة','اربع'],['خمسة','خمس'],['ستة','ست'],['سبعة','سبع'],['تمانية','تمان','ثمانية','ثمان'],['تسعة','تسع'],['عشرة','عشر']];
+const fold = s => s.normalize('NFKC').replace(/[\u064B-\u065F\u0670\u0640]/gu,'').replace(/[أإآٱ]/gu,'ا').replace(/ى/gu,'ي').replace(/ة/gu,'ه').replace(/[٠-٩۰-۹]/gu,x => String((x.charCodeAt(0)-0x660)%16));
+const numbers = new Map(words.flatMap((forms,q) => forms.map(w=>[fold(w),q])));
+const filler = new Set('عايز عاوز عايزلي عاوزلي عايزه عاوزه عايزين ممكن لو سمحت من فضلك هات هاتلي اديني خليها عاوزين و مع كمان طلب طلبية عايزها'.split(' ').map(fold));
+const negation = new Set('مش غير منغير بدون بلاش الغي ناقص بدل زيادة زياده'.split(' ').map(fold));
+const aliases = menu.flatMap(item => [...item.aka.map(a=>({a:fold(a).split(' '),item,q:null})),...(item.dual||[]).map(a=>({a:[fold(a)],item,q:2}))]).sort((x,y)=>y.a.length-x.a.length);
+function tokensOf(input) {
+  const all = fold(input).match(/[0-9]+(?:[.٫][0-9]+)?|[\p{L}]+|[,،;؛\n\/−-]/gu)||[];
+  const vocab = new Set([...aliases.map(x=>x.a[0]),...numbers.keys(),...filler,...negation]);
+  return all.flatMap(x=>x.length>2&&x.startsWith('و')&&(vocab.has(x.slice(1))||/^\d+$/.test(x.slice(1)))&&!numbers.has(x)?['و',x.slice(1)]:[x]);
+}
+function parseOrder(input) {
+  const tokens=tokensOf(input), basket={}, issues=[];
+  const sep=new Set(['و','،',',','؛',';','\n','/']);
+  const getNum=t=>numbers.get(t)??(/^[0-9]+$/.test(t||'')?Number(t):null);
+  const find=(p)=>aliases.find(({a})=>a.every((w,k)=>w===tokens[p+k]));
+  if(tokens.some(t=>negation.has(t))) return {basket,issues:['الطلب فيه تعديل أو استبعاد. جرّب تكتب الأصناف والكميات بس، أو ضيفها من المنيو.']};
+  let p=0,pending=null;
+  const add=(item,q)=>{
+    if(!Number.isSafeInteger(q)||q<1||q>maxQty){issues.push(`الكمية لازم تكون من ١ لحد ٩٩: ${item.name}.`);return;}
+    if((basket[item.id]||0)+q>maxQty){issues.push(`الكمية أكبر من ٩٩: ${item.name}.`);return;}
+    basket[item.id]=(basket[item.id]||0)+q;
+  };
+  while(p<tokens.length){
+    const t=tokens[p];
+    if(sep.has(t)){
+      if(pending!==null) {issues.push(`كمية من غير صنف: ${fmt(pending)}.`);pending=null;}
+      p++;continue;
+    }
+    const match=find(p);
+    if(match){
+      const end=p+match.a.length;
+      let suffix=getNum(tokens[end]);
+      if(suffix!==null&&find(end+1)) suffix=null;
+      const next=t=>/^(?:-|−|[0-9]+[.٫][0-9]+)$/.test(t||'');
+      if(pending===null&&next(tokens[end])){
+        issues.push(`كمية مش مدعومة جنب ${match.item.name}.`);
+        p=end+(tokens[end]==='-'||tokens[end]==='−'?Math.min(2,tokens.length-end):1); continue;
+      }
+      if(pending!==null&&suffix!==null){issues.push(`فيه كميتين جنب ${match.item.name}.`);pending=null;p=end+1;continue;}
+      const q=pending??suffix??match.q??1;
+      add(match.item,q); pending=null;p=end+(suffix===null?0:1);continue;
+    }
+    const qty=getNum(t);
+    if(qty!==null){
+      if(pending===null) pending=qty;
+      else {issues.push('اكتب كل كمية برقم واحد (زي ١٢).');pending=NaN;}
+     p++;continue;
+    }
+    if(t==='-'||t==='−'||/^[0-9]+[.٫][0-9]+$/.test(t)){
+      issues.push('الكسور والكميات السالبة مش مدعومة.'); pending=NaN;
+      if((t==='-'||t==='−')&&getNum(tokens[p+1])!==null)p++;
+      p++;continue;
+    }
+    if(!filler.has(t)) {issues.push(`كلمة محتاجة مراجعة: ${t.replace(/[0-9]/g,d=>arab[d])}.`);pending=null;}
+    p++;
+  }
+  if(pending!==null&&Number.isFinite(pending))issues.push(`كمية من غير صنف: ${fmt(pending)}.`);
+  return {basket,issues:[...new Set(issues)]};
+}
+const $ = id => document.getElementById(id);
+const order = $('order');
+const mic = $('mic');
+const cart = {};
+const waTemplate='https://wa.me/?text=ORDER_TEMPLATE_TOKEN';
+function announce(text,ok=false){const s=$('parse-state');s.hidden=!text;s.textContent=text;s.classList.toggle('ok',ok);}
+function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
+function button(text,label,onClick){const b=el('button',text);b.type='button';b.setAttribute('aria-label',label);b.onclick=onClick;return b;}
+function change(id,delta,focusKey){
+  const q=(cart[id]||0)+delta;
+  if(q>maxQty)return;
+  if(q<=0)delete cart[id];else cart[id]=q;
+  render();
+  if(focusKey){const node=$(focusKey);if(node&&!node.disabled)node.focus({preventScroll:true});else ($(focusKey.replace(/plus$/,'minus'))||$('clear').hidden&&$('parse')||$('clear')).focus({preventScroll:true});}
+}
+function render(){
+  const live=menu.filter(x=>cart[x.id]);
+  const rows=live.map(item=>{
+    const q=cart[item.id], row=el('li',undefined,'cartrow'), desc=el('div'), steps=el('div',undefined,'stepper');
+    const unit=el('span',undefined,'price');unit.append('سعر الوحدة: ',el('bdi',price(item.price),'amount unit-price'));
+    desc.append(el('span',item.name,'itemname'),unit);
+    const plus=button('+',`زوّد ${item.name}`,()=>change(item.id,1,`${item.id}-plus`));plus.id=`${item.id}-plus`;plus.disabled=q>=maxQty;
+    const minus=button('−',`قلّل ${item.name}`,()=>change(item.id,-1,`${item.id}-minus`));minus.id=`${item.id}-minus`;
+    steps.append(minus,el('bdi',fmt(q),'amount qty'),plus);
+    const line=el('div',undefined,'lineprice');line.append('حساب الصنف',el('bdi',price(lineTotal(item,q)),'amount line-total'));
+    row.dataset.item=item.id;row.append(desc,steps,line);return row;
+  });
+  $('rows').replaceChildren(...rows);
+  const total=live.reduce((n,item)=>n+lineTotal(item,cart[item.id]),0);
+  $('empty').hidden=Boolean(live.length);$('clear').hidden=!live.length;$('total').textContent=price(total);$('preview').hidden=!live.length;
+  const text=live.length?['أهلاً، ده طلب من المنيو التجريبي:',...live.map(i=>`${fmt(cart[i.id])} × ${i.name} بـ${fmt(i.price)} = ${price(lineTotal(i,cart[i.id]))}`),`الإجمالي: ${price(total)}`].join('\n'):'';
+  $('message').value=text;
+  if(text) $('whatsapp').href=waTemplate.replace('ORDER_TEMPLATE_TOKEN',encodeURIComponent(text));else $('whatsapp').removeAttribute('href');
+}
+function apply(){
+  if(!order.value.trim()){announce('اكتب الطلب أو اضغط «جرّب مثال».');return;}
+  const result=parseOrder(order.value);
+  if(!Object.keys(result.basket).length){announce((result.issues.length? result.issues.slice(0,2).join(' ')+' ':'')+'ما اتضافش حاجة. جرّب أسماء الأصناف زي المنيو.');return;}
+  for(const k of Object.keys(cart))delete cart[k];
+  Object.assign(cart,result.basket);render();
+  if(result.issues.length)announce('راجع السلة قبل ما تبعت. '+result.issues.slice(0,3).join(' '));
+  else announce('الطلب اتحط في السلة. راجع الأصناف والكميات.',true);
+}
+$('parse').onclick=apply;
+$('sample').onclick=()=>{order.value=sample;announce('ده مثال جاهز. دوس «حلّل الطلب» وهيظهر في السلة.',true);};
+$('clear').onclick=()=>{for(const k of Object.keys(cart))delete cart[k];render();announce('السلة اتفضّت.',true);$('parse').focus();};
+order.addEventListener('input',()=>announce(''));
+$('menu').append(...menu.map(item=>{
+  const li=el('li'), b=button('',`ضيف ${item.name}، ${price(item.price)}`,()=>change(item.id,1));
+  const d=el('span');d.append(el('span',item.name),el('span',price(item.price),'price'));
+  b.append(d,el('span','+','addmark'));li.append(b);return li;
+}));
+const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
+const speechError={ 'not-allowed':'إذن الميكروفون مش متاح. اسمح به من إعدادات المتصفح أو اكتب طلبك.', 'service-not-allowed':'خدمة تحويل الكلام مش متاحة هنا. اكتب طلبك.', 'audio-capture':'المتصفح مش لاقي ميكروفون شغّال. اكتب طلبك.',network:'خدمة الصوت ما ردّتش. جرّب بالنت أو اكتب طلبك.', 'no-speech':'المتصفح ما سمعش كلام واضح. جرّب تاني أو اكتب طلبك.', 'language-not-supported':'المتصفح ما بيدعمش تحويل الكلام بالمصري هنا. اكتب طلبك.', aborted:'الصوت اتوقف. تقدر تكتب طلبك.' };
+const say=t=>{$('mic-state').textContent=t;};
+let active=null;
+if(!Speech){mic.disabled=true;$('mic-label').textContent='الصوت مش متاح هنا';say('اكتب طلبك في الخانة تحت. جرّب الصوت في كروم لو متاح على جهازك.');}
+else mic.onclick=()=>{
+  if(active){try{active.stop();}catch{}return;}
+  const r=new Speech();r.lang='ar-EG';r.continuous=false;r.interimResults=false;r.maxAlternatives=1;
+  let finished=false,timer;
+  active=r;mic.classList.add('rec');$('mic-label').textContent='إيقاف الميكروفون';say('المتصفح بيجهّز الميكروفون…');
+  r.onstart=()=>say('بيسمعك دلوقتي. قول الأصناف والكميات.');
+  r.onresult=e=>{const t=e.results[e.resultIndex]?.[0]?.transcript?.trim();if(!t)return;finished=true;order.value=t.slice(0,400);apply();say('الكلام اتحوّل لنص. راجع النص والسلة قبل ما تبعت.');};
+  r.onerror=e=>{finished=true;say(speechError[e.error]||'الصوت ما اشتغلش. اكتب طلبك في الخانة تحت.');};
+  r.onend=()=>{clearTimeout(timer);if(active===r)active=null;mic.classList.remove('rec');$('mic-label').textContent='ابدأ الكلام';if(!finished)say('ما وصلش نص من الصوت. اكتب طلبك أو جرّب تاني.');};
+  try{r.start();timer=setTimeout(()=>{if(active===r){r.abort();}},18000);}catch{finished=true;r.onend();say('الميكروفون ما اشتغلش. اكتب طلبك في الخانة تحت.');}
+};
+render();
+</script>
+</body>
+</html>
